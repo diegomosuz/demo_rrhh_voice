@@ -1,0 +1,8 @@
+streamlit
+litellm
+faiss-cpu
+sentence-transformers
+python-dotenv
+speechrecognition
+pyaudio
+gTTS

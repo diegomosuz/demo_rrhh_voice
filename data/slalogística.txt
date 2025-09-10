@@ -1,0 +1,8 @@
+Acuerdos de Nivel de Servicio (SLA) – Logística 2025
+
+1. El operador logístico debe entregar el 95% de los pedidos en el plazo comprometido.
+2. Las franjas horarias de entrega son: 9–13 h, 13–18 h, 18–22 h.
+3. Los pedidos despachados después de las 18 h se consideran del día siguiente.
+4. Si el pedido se retrasa más de 48 h sobre la fecha estimada, el cliente recibe un cupón de descuento.
+5. El SLA establece respuesta a reclamos logísticos en un máximo de 48 h.
+6. Todos los envíos cuentan con seguro por el valor declarado del producto.
